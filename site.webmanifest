@@ -1,0 +1,21 @@
+{
+  "name": "WindCycle Logistics",
+  "short_name": "WindCycle",
+  "description": "Wind turbine blade disposal and recycling coordination.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1E405A",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/windcycle-mark.png",
+      "sizes": "560x574",
+      "type": "image/png"
+    }
+  ]
+}
